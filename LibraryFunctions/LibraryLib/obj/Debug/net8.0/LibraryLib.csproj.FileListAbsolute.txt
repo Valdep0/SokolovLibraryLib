@@ -1,0 +1,11 @@
+F:\visual studio\с#\LibraryFunctions\LibraryLib\bin\Debug\net8.0\LibraryLib.deps.json
+F:\visual studio\с#\LibraryFunctions\LibraryLib\bin\Debug\net8.0\LibraryLib.dll
+F:\visual studio\с#\LibraryFunctions\LibraryLib\bin\Debug\net8.0\LibraryLib.pdb
+F:\visual studio\с#\LibraryFunctions\LibraryLib\obj\Debug\net8.0\LibraryLib.GeneratedMSBuildEditorConfig.editorconfig
+F:\visual studio\с#\LibraryFunctions\LibraryLib\obj\Debug\net8.0\LibraryLib.AssemblyInfoInputs.cache
+F:\visual studio\с#\LibraryFunctions\LibraryLib\obj\Debug\net8.0\LibraryLib.AssemblyInfo.cs
+F:\visual studio\с#\LibraryFunctions\LibraryLib\obj\Debug\net8.0\LibraryLib.csproj.CoreCompileInputs.cache
+F:\visual studio\с#\LibraryFunctions\LibraryLib\obj\Debug\net8.0\LibraryLib.dll
+F:\visual studio\с#\LibraryFunctions\LibraryLib\obj\Debug\net8.0\refint\LibraryLib.dll
+F:\visual studio\с#\LibraryFunctions\LibraryLib\obj\Debug\net8.0\LibraryLib.pdb
+F:\visual studio\с#\LibraryFunctions\LibraryLib\obj\Debug\net8.0\ref\LibraryLib.dll
